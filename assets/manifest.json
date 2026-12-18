@@ -1,0 +1,31 @@
+{
+  "particles": [
+    "bolt.png",
+    "bubble.png",
+    "diamond.png",
+    "glow.png",
+    "heart.png",
+    "ring.png",
+    "smoke.png",
+    "snowflake.png",
+    "spark.png",
+    "star.png"
+  ],
+  "sounds": [
+    "bell.mp3",
+    "bubble.mp3",
+    "chirp.mp3",
+    "clap.mp3",
+    "click.mp3",
+    "ding.mp3",
+    "hihat.mp3",
+    "kick.mp3",
+    "midas_fast.mp3",
+    "midas_touch.mp3",
+    "pop.mp3",
+    "rust.mp3",
+    "snare.mp3",
+    "thud.mp3",
+    "xp gain.mp3"
+  ]
+}
